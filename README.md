@@ -1,23 +1,19 @@
-# Business Innovation Quest: Quick Cards Edition
+# Business Innovation Quest: Mission Home Edition
 
-A simpler, phone-first, seven-mission microlearning experience for ITE students.
+## GitHub Pages
+Upload `index.html`, `style.css`, and `app.js` to the root of a GitHub repository. Enable Settings > Pages > Deploy from branch > main > root.
 
 ## What's new
-- One question card at a time, with Back/Next navigation and seven mission buttons.
-- Short phrases instead of lengthy paragraphs; examples on every card.
-- All original assignment themes retained, including 3 value propositions, 3 target groups per company, 8 distinct strengths/weaknesses, 2 company problems, SCAMPER prompts and individual reflections.
-- One short reflection entry for each learning point, and a before/after example for each prompt recommendation.
-- Browser print-to-PDF for each mission; authentic AI screenshots can be attached in Mission 5.
-- Autosave and downloadable JSON backups. No login, database or paid API.
+- Main landing page shows the complete titles of all 7 missions as large tappable cards. Students can access any mission at any time.
+- Heading changed to **Innovation & Enterprise SDL**.
+- Competitor challenge does not reveal correct answers before students tap.
+- Two additional requested incorrect-answer choices: Spotify versus Sony Music, and KFC versus Mcdonalds.
+- One short question card at a time, browser autosave, JSON backup/restore and browser Print > Save as PDF per mission.
 
-## Publish to GitHub Pages
-1. Create a GitHub repository.
-2. Upload `index.html`, `style.css`, and `app.js` to the root of the `main` branch.
-3. In Settings > Pages choose Deploy from a branch, `main`, `/(root)`.
-4. Open the GitHub Pages link on a phone or laptop.
+## Teacher note about KFC vs McDonald's
+These businesses are genuine competitors in the F&B fast-food market. The requested *incorrect* classification is implemented as a teaching exercise about selecting **closely comparable** businesses, not as a factual claim that they are not competitors. Consider revising the exercise if students are being assessed on whether companies compete in the same industry.
 
-## Student instructions
-Tap a mission number. Answer one card. Tap Next. At the end of the mission, tap Finish. Tap Save this mission as PDF and choose Save as PDF in the browser print menu. Upload authentic screenshots of AI prompts and responses in Mission 5. Download a backup if changing devices.
-
-## Lecturer notes
-This is a *microlearning scaffold*, not an automatic assessment or a replacement for the full assignment brief. Answers are intentionally shorter, so lecturers may ask students to expand them for graded submissions. Mission 5 has one refined solution per company; the original assessment guide may require two proposed solutions per company. Completion tracks card navigation, not the accuracy or completeness of answers. No staff-only sample answers are included. Data remains in local browser storage and can be lost if the browser is cleared.
+## Limitations
+- No external AI API; students capture authentic prompts and responses from their chosen GenAI tool.
+- Completing cards is not automated assessment of answer quality. Short answers may need expansion for formal grading.
+- Data stays in browser storage. Download backups regularly.
