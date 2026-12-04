@@ -1,30 +1,23 @@
-# Business Innovation Quest
+# Business Innovation Quest: Quick Cards Edition
 
-A mobile-friendly, seven-mission self-directed microlearning app for ITE students.
+A simpler, phone-first, seven-mission microlearning experience for ITE students.
 
-## Publish with GitHub Pages
-1. Create a public GitHub repository, for example `business-innovation-quest`.
-2. Upload **index.html**, **style.css**, and **app.js** to the repository root.
-3. Open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, branch **main**, folder **/(root)**, and save.
-4. Open the GitHub Pages address shown in Settings → Pages.
+## What's new
+- One question card at a time, with Back/Next navigation and seven mission buttons.
+- Short phrases instead of lengthy paragraphs; examples on every card.
+- All original assignment themes retained, including 3 value propositions, 3 target groups per company, 8 distinct strengths/weaknesses, 2 company problems, SCAMPER prompts and individual reflections.
+- One short reflection entry for each learning point, and a before/after example for each prompt recommendation.
+- Browser print-to-PDF for each mission; authentic AI screenshots can be attached in Mission 5.
+- Autosave and downloadable JSON backups. No login, database or paid API.
 
-## Student workflow
-- Enter your name and class.
-- Complete the seven missions in order, or revisit any mission using the navigation.
-- Click **Mark complete** when all required answers are filled in. Mission 5 also requires four screenshots (initial and engineered AI prompt+response for each company).
-- Click **Save mission as PDF**. In the browser print dialog choose **Save as PDF** (on mobile, use the browser's Print/Save to PDF option). Repeat for each mission.
-- Use **Save backup** to download your answers as JSON. **Load backup** restores them on another browser/device.
+## Publish to GitHub Pages
+1. Create a GitHub repository.
+2. Upload `index.html`, `style.css`, and `app.js` to the root of the `main` branch.
+3. In Settings > Pages choose Deploy from a branch, `main`, `/(root)`.
+4. Open the GitHub Pages link on a phone or laptop.
 
-## Important notes
-- This is a **static app** with no server, no login and no paid API. It does **not** automatically generate GenAI responses. Students use a separate AI tool and upload authentic screenshots.
-- Autosave uses browser localStorage. Clearing site data or using private browsing may erase work. Download backups regularly. Images are compressed before saving, but storage limits still apply.
-- PDF creation uses the browser's built-in print-to-PDF feature, so no external JavaScript libraries are required.
-- The app is a scaffold, not an automated grader. The repeat checker only catches exact text duplicates; teachers should review semantic overlaps, factual claims and quality.
-- Mission 5 covers one refined solution per company, as requested in the seven-mission brief. Some full assessment guides ask for two alternative solutions per company; add that as a teacher extension if needed.
-- Staff-only sample answers are intentionally not bundled with the student-facing files.
+## Student instructions
+Tap a mission number. Answer one card. Tap Next. At the end of the mission, tap Finish. Tap Save this mission as PDF and choose Save as PDF in the browser print menu. Upload authentic screenshots of AI prompts and responses in Mission 5. Download a backup if changing devices.
 
-## Mobile enhancements
-- Optimised for narrow iPhone and Android screens, including 320px widths.
-- Horizontal swipeable mission navigation, touch-sized controls, no sideways page scrolling.
-- Sticky bottom action buttons and readable 16px text fields (reduces iPhone auto-zoom).
-- PDF export uses the phone browser's Print/Save as PDF flow. On iOS, use Share > Print, then save/share the PDF from the print preview.
+## Lecturer notes
+This is a *microlearning scaffold*, not an automatic assessment or a replacement for the full assignment brief. Answers are intentionally shorter, so lecturers may ask students to expand them for graded submissions. Mission 5 has one refined solution per company; the original assessment guide may require two proposed solutions per company. Completion tracks card navigation, not the accuracy or completeness of answers. No staff-only sample answers are included. Data remains in local browser storage and can be lost if the browser is cleared.
