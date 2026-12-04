@@ -22,3 +22,9 @@ A mobile-friendly, seven-mission self-directed microlearning app for ITE student
 - The app is a scaffold, not an automated grader. The repeat checker only catches exact text duplicates; teachers should review semantic overlaps, factual claims and quality.
 - Mission 5 covers one refined solution per company, as requested in the seven-mission brief. Some full assessment guides ask for two alternative solutions per company; add that as a teacher extension if needed.
 - Staff-only sample answers are intentionally not bundled with the student-facing files.
+
+## Mobile enhancements
+- Optimised for narrow iPhone and Android screens, including 320px widths.
+- Horizontal swipeable mission navigation, touch-sized controls, no sideways page scrolling.
+- Sticky bottom action buttons and readable 16px text fields (reduces iPhone auto-zoom).
+- PDF export uses the phone browser's Print/Save as PDF flow. On iOS, use Share > Print, then save/share the PDF from the print preview.
