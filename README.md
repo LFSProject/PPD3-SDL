@@ -1,19 +1,21 @@
-# Business Innovation Quest: Mission Home Edition
+# Business Innovation Quest: Arcade Edition
 
-## GitHub Pages
-Upload `index.html`, `style.css`, and `app.js` to the root of a GitHub repository. Enable Settings > Pages > Deploy from branch > main > root.
+A GitHub Pages-ready, mobile-friendly, seven-mission microlearning app.
 
-## What's new
-- Main landing page shows the complete titles of all 7 missions as large tappable cards. Students can access any mission at any time.
-- Heading changed to **Innovation & Enterprise SDL**.
-- Competitor challenge does not reveal correct answers before students tap.
-- Two additional requested incorrect-answer choices: Spotify versus Sony Music, and KFC versus Mcdonalds.
-- One short question card at a time, browser autosave, JSON backup/restore and browser Print > Save as PDF per mission.
+## Publish
+Upload `index.html`, `style.css` and `app.js` to your GitHub repository root. Under Settings > Pages choose Deploy from branch > main > root.
 
-## Teacher note about KFC vs McDonald's
-These businesses are genuine competitors in the F&B fast-food market. The requested *incorrect* classification is implemented as a teaching exercise about selecting **closely comparable** businesses, not as a factual claim that they are not competitors. Consider revising the exercise if students are being assessed on whether companies compete in the same industry.
+## New features
+- Arcade-themed level selection with all seven mission titles.
+- Persistent **Home** button alongside **Finish mission / Next**, plus a top-level Mission map button.
+- Every mission finish opens a replayable animated reward: bubble tea, shaking phone, pouring coins, dancing purple cosmic villain, falling dollar bills, star, and laptop.
+- XP is awarded once per mission, but animations can be replayed by completing it again.
+- Short guided question cards, authentic GenAI screenshot uploads, PDF export, autosave and JSON backups remain.
+
+## Teaching note
+KFC and McDonald's are actual competitors. Their requested incorrect classification in the quiz is described as a narrower exercise-specific comparison, not a factual statement that they do not compete. Staff-only sample answers are not bundled.
 
 ## Limitations
-- No external AI API; students capture authentic prompts and responses from their chosen GenAI tool.
-- Completing cards is not automated assessment of answer quality. Short answers may need expansion for formal grading.
-- Data stays in browser storage. Download backups regularly.
+- Mission completion is based on reaching Finish, not automated grading.
+- Browser PDF uses Print > Save as PDF. Student answers remain in local browser storage; back up regularly.
+- The Mission 4 character is an original playful purple cosmic villain represented with an animated emoji, rather than licensed Thanos artwork.
